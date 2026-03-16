@@ -6,3 +6,13 @@
 //
 
 import Foundation
+
+struct APIKeys {
+    
+    static let base_Url = "https://jsonplaceholder.typicode.com/"
+    
+    struct Endpoint {
+        static let endP = "posts"
+    }
+    
+}
